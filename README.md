@@ -105,3 +105,7 @@ make clean && make all cia
 ## Disclaimer
 
 XMB3DS is provided as-is as an independent, non-commercial homebrew project inspired by the CrossMediaBar (XMB) interface. It is **not** affiliated with, endorsed by, or sponsored by **Sony Interactive Entertainment Inc.** or **Nintendo Co., Ltd.** All product names, logos, and trademarks are the property of their respective owners.
+
+## License
+
+Released under the [MIT License](./LICENSE).
