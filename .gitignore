@@ -1,0 +1,23 @@
+# Build outputs
+build/
+*.elf
+*.lst
+*.map
+*.smdh
+*.3dsx
+*.cia
+
+# Generated & user-supplied binary assets
+assets/
+romfs/
+theme/
+
+# Environment, OS, and temporary files
+.DS_Store
+.env
+.env.*
+*.bak
+*.tmp
+*.log
+__pycache__/
+*.pyc
